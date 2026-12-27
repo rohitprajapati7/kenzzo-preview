@@ -125,7 +125,7 @@ The output is a static single-page app (`dist/`). SPA fallback rules are include
 **SEO note:** page titles and descriptions are set at runtime, which Google indexes. Link-preview crawlers (WhatsApp, Facebook, X) only read the static tags in `index.html`. If per-page previews matter, add pre-rendering at deploy time.
 
 ## Accessibility
-
+website link: https://kenzzo-preview-psi.vercel.app/
 - Semantic landmarks, a skip link, one `<h1>` per page, and labelled sections.
 - Visible focus rings; keyboard-operable menu with a focus trap and Escape to close.
 - Accordion follows the WAI-ARIA disclosure pattern.
